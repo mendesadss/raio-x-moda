@@ -274,7 +274,7 @@ ANALISE = {
   final='OBSERVAR · dado insuficiente (loja bloqueia leitura) para recomendar como molde'),
 
 'aelidice': dict(
-  lado='feminino (parcial)', cat='loja generalista — moda, casa, ferramentas, carro e eletrônicos', moeda='USD',
+  lado='fora do escopo', cat='loja generalista — moda, casa, ferramentas, carro e eletrônicos', moeda='USD',
   modelo='DROPSHIP PURO', pmodelo='p-a', veredito='FORA DO ESCOPO', pveredito='p-c',
   nivel='—', pnivel='p-n', defens='ARBITRAGEM', pdefens='p-c',
   porte='enxuta', momentum='INDEFINIDO', pmomentum='p-n',
