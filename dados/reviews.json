@@ -1,0 +1,281 @@
+{
+ "celsior-shop.com": {
+  "dominio": "celsior-shop.com",
+  "produtos": [],
+  "declarado_home": null,
+  "apps_review": []
+ },
+ "lilylove.com": {
+  "dominio": "lilylove.com",
+  "produtos": [
+   {
+    "handle": "comfortable-wireless-full-coverage-jelly-smoothing-bra",
+    "reviewCount": 362,
+    "ratingValue": null,
+    "fonte": "json-ld solto"
+   },
+   {
+    "handle": "lifting-wire-free-antibacterial-jelly-bra",
+    "reviewCount": 200,
+    "ratingValue": null,
+    "fonte": "json-ld solto"
+   },
+   {
+    "handle": "unlined-plunge-balconette-bra-with-underwire",
+    "reviewCount": 100,
+    "ratingValue": null,
+    "fonte": "json-ld solto"
+   },
+   {
+    "handle": "colombianas-shapewear-for-women-tummy-control-bodysuit-body-shaper",
+    "reviewCount": 1361,
+    "ratingValue": null,
+    "fonte": "json-ld solto"
+   },
+   {
+    "handle": "high-waisted-tummy-control-mesh-bikini-set",
+    "reviewCount": 472,
+    "ratingValue": null,
+    "fonte": "json-ld solto"
+   },
+   {
+    "handle": "easy-off-seamless-sculpting-bodysuit-shapewear",
+    "reviewCount": 1229,
+    "ratingValue": null,
+    "fonte": "json-ld solto"
+   },
+   {
+    "handle": "lilylove-full-coverage-lace-minimizer-bra",
+    "reviewCount": 33,
+    "ratingValue": null,
+    "fonte": "json-ld solto"
+   },
+   {
+    "handle": "seamless-high-waist-shaping-panty",
+    "reviewCount": 2,
+    "ratingValue": null,
+    "fonte": "json-ld solto"
+   },
+   {
+    "handle": "women-s-tummy-control-one-piece-swimdress",
+    "reviewCount": 833,
+    "ratingValue": null,
+    "fonte": "json-ld solto"
+   },
+   {
+    "handle": "seamless-deep-v-push-up-wireless-bra",
+    "reviewCount": 1308,
+    "ratingValue": null,
+    "fonte": "json-ld solto"
+   },
+   {
+    "handle": "seamless-cotton-no-show-g-string-thong",
+    "reviewCount": 55,
+    "ratingValue": null,
+    "fonte": "json-ld solto"
+   },
+   {
+    "handle": "deep-v-cross-back-ruched-one-piece-swimsuit",
+    "reviewCount": 166,
+    "ratingValue": null,
+    "fonte": "json-ld solto"
+   }
+  ],
+  "declarado_home": null,
+  "apps_review": [
+   "loox",
+   "okendo"
+  ],
+  "pedidos_estimados": {
+   "base_reviews": 6121,
+   "fonte_base": "soma de 12 produtos amostrados (piso, nao total)",
+   "a_3pct": 204033,
+   "a_1pct": 612100
+  }
+ },
+ "oglmove.com": {
+  "dominio": "oglmove.com",
+  "produtos": [
+   {
+    "handle": "2pcs-set-boatneck-batwing-sleeve-top-wide-leg-palazzo-pants-with-pockets",
+    "reviewCount": 103,
+    "ratingValue": "4.53",
+    "fonte": "schema.org"
+   },
+   {
+    "handle": "2pcs-set-boatneck-flutter-sleeves-polka-dot-top-a-line-flare-skirt",
+    "reviewCount": 6,
+    "ratingValue": "4.33",
+    "fonte": "schema.org"
+   },
+   {
+    "handle": "2pcs-set-boatneck-top-maxi-flared-pull-on-skirt",
+    "reviewCount": 55,
+    "ratingValue": "4.55",
+    "fonte": "schema.org"
+   },
+   {
+    "handle": "2pcs-set-boatneck-waist-defined-top-maxi-flared-pull-on-skirt",
+    "reviewCount": 56,
+    "ratingValue": "4.48",
+    "fonte": "schema.org"
+   },
+   {
+    "handle": "2pcs-set-boatneck-waist-defined-top-pintuck-wide-leg-pants",
+    "reviewCount": 2,
+    "ratingValue": "3.0",
+    "fonte": "schema.org"
+   },
+   {
+    "handle": "2pcs-set-boatneck-waist-defined-top-tailored-shorts-with-pockets",
+    "reviewCount": 2,
+    "ratingValue": "5.0",
+    "fonte": "schema.org"
+   },
+   {
+    "handle": "2pcs-set-collared-v-neck-sleeveless-top-mid-rise-flared-pant-with-pockets-1",
+    "reviewCount": 108,
+    "ratingValue": "4.54",
+    "fonte": "schema.org"
+   },
+   {
+    "handle": "2pcs-set-crewneck-short-sleeve-tee-mid-rise-pleated-wide-leg-pants-with-pockets",
+    "reviewCount": 57,
+    "ratingValue": "4.39",
+    "fonte": "schema.org"
+   },
+   {
+    "handle": "2pcs-set-crewneck-tee-mid-rise-tapered-with-pockets",
+    "reviewCount": 170,
+    "ratingValue": "4.45",
+    "fonte": "schema.org"
+   },
+   {
+    "handle": "2pcs-set-cropped-ruched-bra-top-a-line-ruched-maxi-skirt",
+    "reviewCount": 2,
+    "ratingValue": "5.0",
+    "fonte": "schema.org"
+   }
+  ],
+  "declarado_home": 25000,
+  "apps_review": [
+   "judge.me"
+  ],
+  "pedidos_estimados": {
+   "base_reviews": 561,
+   "fonte_base": "soma de 10 produtos amostrados (piso, nao total)",
+   "a_3pct": 18700,
+   "a_1pct": 56100
+  },
+  "alerta_home": "A home declara 25000 reviews. Numero de marketing, NAO usado para derivar pedidos. Cruze com a idade do dominio antes de acreditar."
+ },
+ "aelidice.com": {
+  "dominio": "aelidice.com",
+  "produtos": [],
+  "declarado_home": null,
+  "apps_review": []
+ },
+ "angelcurves.com": {
+  "dominio": "angelcurves.com",
+  "produtos": [
+   {
+    "handle": "bbl-shorts",
+    "reviewCount": 335,
+    "ratingValue": "4.76",
+    "fonte": "schema.org"
+   },
+   {
+    "handle": "extreme-waist-trainer-3-hook-black",
+    "reviewCount": 4011,
+    "ratingValue": "4.72",
+    "fonte": "schema.org"
+   },
+   {
+    "handle": "hourglass-bodysuit-thong-beige",
+    "reviewCount": 134,
+    "ratingValue": "4.51",
+    "fonte": "schema.org"
+   },
+   {
+    "handle": "waist-training-vest",
+    "reviewCount": 1596,
+    "ratingValue": "4.69",
+    "fonte": "schema.org"
+   },
+   {
+    "handle": "double-compression-waist-trainer",
+    "reviewCount": 1073,
+    "ratingValue": "4.64",
+    "fonte": "schema.org"
+   },
+   {
+    "handle": "booty-lifting-shorts",
+    "reviewCount": 102,
+    "ratingValue": "4.6",
+    "fonte": "schema.org"
+   },
+   {
+    "handle": "coresculpt-compression-waist-trainer",
+    "reviewCount": 10,
+    "ratingValue": "4.8",
+    "fonte": "schema.org"
+   },
+   {
+    "handle": "booty-boosting-body-suit-with-side-zipper",
+    "reviewCount": 38,
+    "ratingValue": "4.87",
+    "fonte": "schema.org"
+   },
+   {
+    "handle": "smooth-sculpt-bodysuit",
+    "reviewCount": 20,
+    "ratingValue": "4.6",
+    "fonte": "schema.org"
+   },
+   {
+    "handle": "seamless-back-smoothing-bra",
+    "reviewCount": 19,
+    "ratingValue": "5.0",
+    "fonte": "schema.org"
+   },
+   {
+    "handle": "smooth-sculpt-shaper-shorts",
+    "reviewCount": 7,
+    "ratingValue": "4.57",
+    "fonte": "schema.org"
+   },
+   {
+    "handle": "butt-shaping-high-waist-shorts",
+    "reviewCount": 4,
+    "ratingValue": "4.0",
+    "fonte": "schema.org"
+   }
+  ],
+  "declarado_home": 15797,
+  "apps_review": [
+   "judge.me",
+   "stamped"
+  ],
+  "pedidos_estimados": {
+   "base_reviews": 7349,
+   "fonte_base": "soma de 12 produtos amostrados (piso, nao total)",
+   "a_3pct": 244967,
+   "a_1pct": 734900
+  },
+  "alerta_home": "A home declara 15797 reviews. Numero de marketing, NAO usado para derivar pedidos. Cruze com a idade do dominio antes de acreditar."
+ },
+ "bbeuu.com": {
+  "dominio": "bbeuu.com",
+  "produtos": [],
+  "declarado_home": null,
+  "apps_review": []
+ },
+ "fioboc.com": {
+  "dominio": "fioboc.com",
+  "produtos": [],
+  "declarado_home": null,
+  "apps_review": [
+   "okendo"
+  ]
+ }
+}

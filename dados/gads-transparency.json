@@ -1,0 +1,48 @@
+{
+ "celsior-shop.com": {
+  "anuncia": true,
+  "contagem": 17,
+  "status": "consultado",
+  "criativos_com_data_visivel": 0,
+  "url": "https://adstransparency.google.com/?region=anywhere&domain=celsior-shop.com"
+ },
+ "lilylove.com": {
+  "anuncia": true,
+  "contagem": 9,
+  "status": "consultado",
+  "criativos_com_data_visivel": 0,
+  "url": "https://adstransparency.google.com/?region=anywhere&domain=lilylove.com"
+ },
+ "oglmove.com": {
+  "anuncia": null,
+  "status": "NAO PARSEOU o contador — ler o .txt bruto manualmente antes de declarar",
+  "url": "https://adstransparency.google.com/?region=anywhere&domain=oglmove.com"
+ },
+ "angelcurves.com": {
+  "anuncia": true,
+  "contagem": 33,
+  "status": "consultado",
+  "criativos_com_data_visivel": 0,
+  "url": "https://adstransparency.google.com/?region=anywhere&domain=angelcurves.com"
+ },
+ "bbeuu.com": {
+  "anuncia": true,
+  "contagem": 3,
+  "status": "consultado",
+  "criativos_com_data_visivel": 0,
+  "url": "https://adstransparency.google.com/?region=anywhere&domain=bbeuu.com"
+ },
+ "fioboc.com": {
+  "anuncia": true,
+  "contagem": 500,
+  "status": "consultado",
+  "criativos_com_data_visivel": 0,
+  "url": "https://adstransparency.google.com/?region=anywhere&domain=fioboc.com"
+ },
+ "mentalmens.com": {
+  "anuncia": false,
+  "contagem": 0,
+  "status": "sem anúncio encontrado no Google Ads (0 resultado, confirmado pelo contador da própria página)",
+  "url": "https://adstransparency.google.com/?region=anywhere&domain=mentalmens.com"
+ }
+}

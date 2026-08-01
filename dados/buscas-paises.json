@@ -1,0 +1,11 @@
+[
+  { "pais": "US", "idioma": "ingles",   "termos": ["shapewear", "tummy control bodysuit", "mens shirt"] },
+  { "pais": "GB", "idioma": "ingles",   "termos": ["shapewear", "tummy control bodysuit", "mens shirt"] },
+  { "pais": "CA", "idioma": "ingles",   "termos": ["shapewear", "tummy control bodysuit", "mens shirt"] },
+  { "pais": "AU", "idioma": "ingles",   "termos": ["shapewear", "tummy control bodysuit", "mens shirt"] },
+  { "pais": "DE", "idioma": "alemao",   "termos": ["shapewear damen", "bauchweg body damen", "herren hemd"] },
+  { "pais": "ES", "idioma": "espanhol", "termos": ["faja reductora mujer", "body reductor abdomen", "camisa hombre"] },
+  { "pais": "MX", "idioma": "espanhol", "termos": ["faja colombiana mujer", "faja reductora abdomen", "camisa hombre"] },
+  { "pais": "FR", "idioma": "frances",  "termos": ["gaine amincissante femme", "body gainant ventre", "chemise homme"] },
+  { "pais": "IT", "idioma": "italiano", "termos": ["guaina modellante donna", "body contenitivo pancia", "camicia uomo"] }
+]

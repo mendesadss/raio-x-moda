@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Anchora — Shapewear that stays put</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#16110F;--bg2:#211A17;--primary:#C08B6E;--accent:#E8B4A0;--ink:#F5EFEA;--good:#7FA97F;--line:#332924}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{max-width:100%;display:block}
+.w{max-width:1180px;margin:0 auto;padding:0 22px}
+h1,h2,h3{font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;line-height:1.15}
+.ph{background:linear-gradient(135deg,#2A211C,#3A2E27);border:1px dashed rgba(232,180,160,.35);border-radius:10px;display:flex;align-items:center;justify-content:center;text-align:center;color:var(--accent);font:600 11px/1.45 Inter;letter-spacing:.06em;text-transform:uppercase;padding:14px}
+.btn{display:inline-block;background:var(--primary);color:#1A120E;font:700 15px Inter;padding:16px 34px;border-radius:6px;text-decoration:none;letter-spacing:.02em}
+.btn.alt{background:transparent;color:var(--ink);border:1px solid var(--line)}
+
+/* announcement */
+.ann{background:var(--primary);color:#1A120E;text-align:center;font:600 13px Inter;padding:9px 14px;letter-spacing:.01em}
+/* nav */
+.nv{border-bottom:1px solid var(--line);position:sticky;top:0;background:rgba(22,17,15,.96);backdrop-filter:blur(8px);z-index:20}
+.nv .w{display:flex;align-items:center;justify-content:space-between;height:66px;gap:18px}
+.logo{font-family:'Cormorant Garamond',serif;font-size:27px;letter-spacing:.16em;text-transform:uppercase}
+.nv nav{display:flex;gap:26px;font:500 14px Inter}
+.nv nav a{color:var(--ink);text-decoration:none;opacity:.85}
+.nv .ic{display:flex;gap:16px;font-size:18px}
+.burger{display:none;font-size:22px}
+
+/* hero */
+.hero{display:grid;grid-template-columns:1.05fr 1fr;gap:0;align-items:stretch;border-bottom:1px solid var(--line)}
+.hero .txt{padding:74px 22px 74px 0;max-width:600px;margin-left:auto;width:100%}
+.hero h1{font-size:58px;margin-bottom:20px}
+.hero h1 em{font-style:normal;color:var(--accent)}
+.hero p{font-size:18px;opacity:.82;margin-bottom:28px;max-width:460px}
+.hero .ph{min-height:560px;border-radius:0}
+.stars{color:var(--accent);font-size:14px;margin-bottom:14px;letter-spacing:.05em}
+
+/* trust bar */
+.trust{background:var(--bg2);border-bottom:1px solid var(--line)}
+.trust .w{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;padding:24px 22px;text-align:center}
+.trust b{display:block;font:700 13px Inter;color:var(--accent);letter-spacing:.03em;margin-bottom:4px}
+.trust span{font-size:12.5px;opacity:.68}
+
+/* problema/mecanismo */
+.mech{padding:76px 0;border-bottom:1px solid var(--line)}
+.mech .head{text-align:center;max-width:640px;margin:0 auto 46px}
+.mech h2{font-size:42px;margin-bottom:14px}
+.mech .head p{opacity:.78;font-size:17px}
+.mech .g{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.mech .c{background:var(--bg2);border:1px solid var(--line);border-radius:12px;padding:0 0 26px;overflow:hidden}
+.mech .c .ph{min-height:190px;border-radius:0;border:0;border-bottom:1px solid var(--line)}
+.mech .c h3{font-size:23px;margin:22px 22px 9px}
+.mech .c p{margin:0 22px;opacity:.76;font-size:14.5px}
+.mech .tag{display:inline-block;margin:0 22px 12px;font:700 10.5px Inter;letter-spacing:.12em;text-transform:uppercase;color:var(--good)}
+
+/* colecoes */
+.occ{padding:76px 0;border-bottom:1px solid var(--line)}
+.occ h2{font-size:40px;text-align:center;margin-bottom:12px}
+.occ .sub{text-align:center;opacity:.72;margin-bottom:42px}
+.occ .g{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.occ a{text-decoration:none;color:var(--ink)}
+.occ .ph{min-height:330px;margin-bottom:14px}
+.occ h3{font-size:24px;margin-bottom:3px}
+.occ small{opacity:.6;font-size:13px}
+
+/* best seller */
+.hero2{padding:76px 0;border-bottom:1px solid var(--line);background:var(--bg2)}
+.hero2 .g{display:grid;grid-template-columns:1fr 1fr;gap:52px;align-items:center}
+.hero2 .ph{min-height:440px}
+.hero2 h2{font-size:40px;margin-bottom:16px}
+.hero2 ul{list-style:none;margin:22px 0 26px}
+.hero2 li{padding-left:28px;position:relative;margin-bottom:12px;opacity:.85;font-size:15px}
+.hero2 li:before{content:'✓';position:absolute;left:0;color:var(--good);font-weight:700}
+.price{display:flex;align-items:baseline;gap:12px;margin-bottom:8px}
+.price b{font-size:34px;font-family:'Cormorant Garamond',serif}
+.price s{opacity:.45;font-size:19px}
+.price .off{background:var(--good);color:#12180F;font:700 11px Inter;padding:3px 9px;border-radius:4px;letter-spacing:.04em}
+
+/* reviews */
+.rev{padding:76px 0;border-bottom:1px solid var(--line)}
+.rev h2{font-size:40px;text-align:center;margin-bottom:42px}
+.rev .g{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.rev .c{background:var(--bg2);border:1px solid var(--line);border-radius:12px;padding:26px}
+.rev .c .ph{min-height:150px;margin-bottom:16px}
+.rev .c p{font-size:14.5px;opacity:.86;margin-bottom:14px}
+.rev .who{font:600 13px Inter;color:var(--accent)}
+
+/* faq/fecho */
+.fecho{padding:82px 0;text-align:center}
+.fecho h2{font-size:44px;margin-bottom:16px}
+.fecho p{opacity:.78;max-width:520px;margin:0 auto 30px;font-size:17px}
+footer{border-top:1px solid var(--line);padding:44px 0;background:var(--bg2)}
+footer .g{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:28px}
+footer h4{font:700 12px Inter;letter-spacing:.1em;text-transform:uppercase;color:var(--accent);margin-bottom:14px}
+footer a{display:block;color:var(--ink);opacity:.72;text-decoration:none;font-size:14px;margin-bottom:9px}
+footer .cop{border-top:1px solid var(--line);margin-top:34px;padding-top:20px;font-size:12.5px;opacity:.55;text-align:center}
+
+@media(max-width:860px){
+  .ph{overflow-wrap:anywhere;word-break:break-word}
+  .burger{display:block}
+  .nv nav{display:none}
+  .hero{grid-template-columns:1fr}
+  .hero .txt{padding:44px 0 40px;max-width:none}
+  .hero h1{font-size:38px}
+  .hero .ph{min-height:400px;order:-1}
+  .trust .w{grid-template-columns:1fr 1fr;gap:18px;text-align:left}
+  .mech .g,.occ .g,.rev .g{grid-template-columns:1fr}
+  .mech h2,.occ h2,.rev h2{font-size:31px}
+  .hero2 .g{grid-template-columns:1fr;gap:28px}
+  .hero2 h2{font-size:31px}
+  .fecho h2{font-size:33px}
+  footer .g{grid-template-columns:1fr 1fr}
+}
+</style></head><body>
+
+<!-- BLOCO: trust-bar (faixa de anúncio no topo) -->
+<div class="ann">It stays put or it's free — 30-day fit guarantee · Free shipping over $55</div>
+
+<!-- BLOCO NOVO: header-nav (cabeçalho com menu e carrinho) -->
+<header class="nv"><div class="w">
+  <span class="burger">☰</span>
+  <div class="logo">Anchora</div>
+  <nav>
+    <a href="#">Bodysuits</a><a href="#">Shorts &amp; Briefs</a><a href="#">Waist &amp; Back</a><a href="#">Our Fit Guarantee</a>
+  </nav>
+  <div class="ic"><span>♡</span><span>🛍 <b style="font:700 13px Inter">2</b></span></div>
+</div></header>
+
+<!-- BLOCO: hero -->
+<section class="hero">
+  <div class="txt"><div class="w" style="padding:0">
+    <div class="stars">★★★★★ &nbsp;4.8 · 2,140 reviews</div>
+    <h1>Shapewear that <em>stays where you put it</em>.</h1>
+    <p>Silicone grip waistband and flexible back bones, so it doesn't fold into a roll the moment you sit down. The complaint everyone has — engineered out.</p>
+    <a class="btn" href="#">Shop bestsellers</a>
+    <p style="font-size:13.5px;opacity:.6;margin-top:18px">30-day fit guarantee · Free shipping over $55</p>
+  </div></div>
+  <div class="ph">IMAGEM · mulher sentada de perfil em jeans de cintura alta, mão relaxada na cintura, luz natural de janela — a pose que prova que não enrolou</div>
+</section>
+
+<!-- BLOCO: trust-bar -->
+<section class="trust"><div class="w">
+  <div><b>ANTI-ROLL</b><span>Silicone grip waistband</span></div>
+  <div><b>30-DAY FIT GUARANTEE</b><span>Doesn't fit? Full refund</span></div>
+  <div><b>FREE SHIPPING $55+</b><span>Tracked, US &amp; Canada</span></div>
+  <div><b>SIZE XS–4XL</b><span>Fit help by email in 1 day</span></div>
+</div></section>
+
+<!-- BLOCO: how-it-works (o mecanismo, destilado das lojas MODELAR) -->
+<section class="mech"><div class="w">
+  <div class="head">
+    <h2>Three parts. Three problems solved.</h2>
+    <p>Every other brand sells you "firm compression". We'd rather show you the three pieces that stop shapewear from failing.</p>
+  </div>
+  <div class="g">
+    <div class="c">
+      <div class="ph">IMAGEM · macro da faixa de silicone por dentro do cós, peça virada do avesso</div>
+      <div class="tag">Solves the roll-down</div>
+      <h3>Silicone grip band</h3>
+      <p>A continuous strip inside the waistband that holds against skin. It stays where you set it instead of folding over when you sit.</p>
+    </div>
+    <div class="c">
+      <div class="ph">IMAGEM · macro das barbatanas flexíveis na lombar, peça esticada na mão</div>
+      <div class="tag">Solves the back bunch</div>
+      <h3>Flexible back bones</h3>
+      <p>Two thin, bendable stays along the lower back keep the panel flat, so nothing bunches under a fitted top.</p>
+    </div>
+    <div class="c">
+      <div class="ph">IMAGEM · macro do zíper frontal aberto com a placket cobrindo os dentes</div>
+      <div class="tag">Solves the struggle</div>
+      <h3>Front zip, covered</h3>
+      <p>On and off in seconds. No hardware shows through clothes, and no five-minute wrestling match to get out of it.</p>
+    </div>
+  </div>
+</div></section>
+
+<!-- BLOCO: shop-by-occasion (coleções) -->
+<section class="occ"><div class="w">
+  <h2>Find your layer</h2>
+  <p class="sub">Three families, one waistband that behaves.</p>
+  <div class="g">
+    <a href="#"><div class="ph">IMAGEM · bodysuit nude sobre fundo liso quente, vista frontal inteira</div><h3>Bodysuits</h3><small>Full-body smoothing · from $44.99</small></a>
+    <a href="#"><div class="ph">IMAGEM · short modelador preto dobrado mostrando o cós largo</div><h3>Shorts &amp; Briefs</h3><small>The everyday layer · from $34.99</small></a>
+    <a href="#"><div class="ph">IMAGEM · cinta de 3 colchetes marrom, vista de trás, mostrando o painel largo</div><h3>Waist &amp; Back</h3><small>Adjustable hold · from $39.99</small></a>
+  </div>
+</div></section>
+
+<!-- BLOCO: the-pair (produto herói + oferta) -->
+<section class="hero2"><div class="w"><div class="g">
+  <div class="ph">IMAGEM · o short anti-roll vestido, foto de três quartos, cós visível sob uma camisa levantada</div>
+  <div>
+    <div class="stars">★★★★★ &nbsp;4.8 · 1,204 reviews</div>
+    <h2>The Anti-Roll High-Waist Shorts</h2>
+    <p style="opacity:.8">The pair most customers come back for. Built around the waistband, not around the squeeze.</p>
+    <ul>
+      <li>Wide silicone grip band — stays put through a full day of sitting</li>
+      <li>Two flexible back bones — no fold-over ridge under clothes</li>
+      <li>Silicone leg hem — no ride-up, no thigh chafing</li>
+      <li>Seamless front — invisible under fitted fabric</li>
+    </ul>
+    <div class="price"><b>$34.99</b><s>$69.99</s><span class="off">SAVE 50%</span></div>
+    <p style="font-size:13.5px;opacity:.65;margin-bottom:22px">Buy 2, get 1 free — add three to cart, pay for two.</p>
+    <a class="btn" href="#">Add to cart</a>
+    <a class="btn alt" href="#" style="margin-left:8px">Size guide</a>
+  </div>
+</div></div></section>
+
+<!-- BLOCO: reviews -->
+<section class="rev"><div class="w">
+  <h2>What actually changed</h2>
+  <div class="g">
+    <div class="c">
+      <div class="ph">IMAGEM 9 · foto de cliente, espelho, luz de banheiro, celular na mão (review orgânico)</div>
+      <p>"I sat through a four-hour dinner and never once had to reach down and pull it back into place. That's the whole review."</p>
+      <div class="who">★★★★★ Danielle R. · verified buyer</div>
+    </div>
+    <div class="c">
+      <div class="ph">IMAGEM 10 · foto de cliente de corpo inteiro num vestido, luz de sala (review orgânico)</div>
+      <p>"I've bought five of these over the years and every one rolled. This one doesn't. The silicone band is the difference."</p>
+      <div class="who">★★★★★ Marisol T. · verified buyer</div>
+    </div>
+    <div class="c">
+      <div class="ph">IMAGEM 11 · foto de cliente segurando a peça na mão, close informal (review orgânico)</div>
+      <p>"The front zip sold me. I can actually get out of it in a public bathroom without a fight."</p>
+      <div class="who">★★★★★ Priya K. · verified buyer</div>
+    </div>
+  </div>
+</div></section>
+
+<!-- BLOCO: fecho -->
+<section class="fecho"><div class="w">
+  <h2>Try it for 30 days.</h2>
+  <p>Shaping garments only work if they fit, and fit is hard to judge from a screen. If it isn't right, send it back — we'll refund it in full.</p>
+  <a class="btn" href="#">Shop bestsellers</a>
+</div></section>
+
+<footer><div class="w">
+  <div class="g">
+    <div>
+      <div class="logo" style="font-size:23px;margin-bottom:12px">Anchora</div>
+      <p style="opacity:.65;font-size:14px;max-width:290px">Shapewear engineered around the one thing everyone complains about.</p>
+    </div>
+    <div><h4>Shop</h4><a href="#">Bodysuits</a><a href="#">Shorts &amp; Briefs</a><a href="#">Waist &amp; Back</a></div>
+    <div><h4>Help</h4><a href="#">Size guide</a><a href="#">Shipping</a><a href="#">Returns</a><a href="#">Contact</a></div>
+    <div><h4>Company</h4><a href="#">Our fit guarantee</a><a href="#">Privacy</a><a href="#">Terms</a></div>
+  </div>
+  <div class="cop">© 2026 Anchora. All rights reserved.</div>
+</div></footer>
+</body></html>

@@ -1,0 +1,169 @@
+{
+ "celsior-shop.com": {
+  "status": "BLOQUEADO apos 5 tentativas (declarar lacuna no relatorio)",
+  "dominio": "celsior-shop.com"
+ },
+ "lilylove.com": {
+  "visitas": "20K",
+  "rankGlobal": "2,012,570",
+  "rankPais": "1,265,127",
+  "rankCategoria": null,
+  "bounce": "39.53%",
+  "pagesPerVisit": "1.59",
+  "duracao": "00:00:05",
+  "paises": [
+   {
+    "pais": "United States",
+    "pct": "42.73%"
+   },
+   {
+    "pais": "Vietnam",
+    "pct": "21.13%"
+   },
+   {
+    "pais": "Brazil",
+    "pct": "11.95%"
+   },
+   {
+    "pais": "Netherlands",
+    "pct": "6.59%"
+   },
+   {
+    "pais": "Canada",
+    "pct": "4.74%"
+   },
+   {
+    "pais": "Others",
+    "pct": "12.86%"
+   }
+  ],
+  "status": "OK",
+  "print": "prints/sw-lilylove_com.jpg",
+  "dominio": "lilylove.com"
+ },
+ "oglmove.com": {
+  "visitas": "1.4M",
+  "rankGlobal": null,
+  "rankPais": null,
+  "rankCategoria": null,
+  "bounce": "33.06%",
+  "pagesPerVisit": "7.02",
+  "duracao": "00:05:05",
+  "paises": [
+   {
+    "pais": "United States",
+    "pct": "82.42%"
+   },
+   {
+    "pais": "Canada",
+    "pct": "7.57%"
+   },
+   {
+    "pais": "United Kingdom",
+    "pct": "2.23%"
+   },
+   {
+    "pais": "Italy",
+    "pct": "0.98%"
+   },
+   {
+    "pais": "Germany",
+    "pct": "0.61%"
+   },
+   {
+    "pais": "Others",
+    "pct": "6.19%"
+   }
+  ],
+  "pctMasculino": "14.21%",
+  "pctFeminino": "14.21%",
+  "faixaEtaria": "25 - 34",
+  "status": "OK",
+  "print": "prints/sw-oglmove_com.jpg",
+  "dominio": "oglmove.com"
+ },
+ "aelidice.com": {
+  "visitas": "20K",
+  "rankGlobal": "8,835,366",
+  "rankPais": "231,785",
+  "rankCategoria": null,
+  "bounce": "100%",
+  "pagesPerVisit": "1.00",
+  "duracao": null,
+  "status": "OK",
+  "print": "prints/sw-aelidice_com.jpg",
+  "dominio": "aelidice.com"
+ },
+ "angelcurves.com": {
+  "visitas": "20K",
+  "rankGlobal": "2,472,310",
+  "rankPais": "653,609",
+  "rankCategoria": "6,577",
+  "bounce": "19.91%",
+  "pagesPerVisit": "4.81",
+  "duracao": "00:18:14",
+  "paises": [
+   {
+    "pais": "United States",
+    "pct": "94.95%"
+   },
+   {
+    "pais": "Brazil",
+    "pct": "5.05%"
+   }
+  ],
+  "status": "OK",
+  "print": "prints/sw-angelcurves_com.jpg",
+  "dominio": "angelcurves.com"
+ },
+ "bbeuu.com": {
+  "visitas": "20K",
+  "rankGlobal": null,
+  "rankPais": null,
+  "rankCategoria": null,
+  "bounce": null,
+  "pagesPerVisit": null,
+  "duracao": null,
+  "status": "OK",
+  "print": "prints/sw-bbeuu_com.jpg",
+  "dominio": "bbeuu.com"
+ },
+ "fioboc.com": {
+  "visitas": "114.4K",
+  "rankGlobal": "258,574",
+  "rankPais": "80,788",
+  "rankCategoria": "2,644",
+  "bounce": "34.33%",
+  "pagesPerVisit": "4.51",
+  "duracao": "00:02:41",
+  "paises": [
+   {
+    "pais": "United States",
+    "pct": "43.9%"
+   },
+   {
+    "pais": "Singapore",
+    "pct": "22.25%"
+   },
+   {
+    "pais": "Mexico",
+    "pct": "4.31%"
+   },
+   {
+    "pais": "United Kingdom",
+    "pct": "4.02%"
+   },
+   {
+    "pais": "Canada",
+    "pct": "2.76%"
+   },
+   {
+    "pais": "Others",
+    "pct": "22.76%"
+   }
+  ],
+  "status": "OK",
+  "print": "prints/sw-fioboc_com.jpg",
+  "dominio": "fioboc.com"
+ }
+}

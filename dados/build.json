@@ -1,0 +1,281 @@
+{
+  "_nota": "Contrato de execucao gerado pelo /raio-x Moda (01/08/2026) para o mentorado Elton. Consumido pelo /montar-loja. Copy de PDP escrita a partir da Voz do Mercado (bloco 12) e da Anatomia do Vencedor (bloco 6b) desta mesma pesquisa.",
+
+  "marca": {
+    "nome": "Anchora",
+    "pais": "US",
+    "moeda": "USD",
+    "idioma": "en",
+    "paleta": {
+      "bg": "#16110F",
+      "bg2": "#211A17",
+      "primary": "#C08B6E",
+      "accent": "#E8B4A0",
+      "ink": "#F5EFEA",
+      "good": "#7FA97F",
+      "line": "#332924"
+    },
+    "fontes": {
+      "titulo": { "nome": "Cormorant Garamond", "handle": "cormorant_n5" },
+      "corpo": { "nome": "Inter", "handle": "inter_n4" }
+    },
+    "logo": null,
+    "announcement": "It stays put or it's free — 30-day fit guarantee. Free shipping over $55."
+  },
+
+  "colecoes": [
+    {
+      "handle": "bodysuits",
+      "titulo": "Bodysuits",
+      "descricao_html": "<p>Full-body shaping that stays exactly where you put it. Silicone grip at the waist, flat seams, and a front zip so you never fight to get out of it.</p>"
+    },
+    {
+      "handle": "shorts-and-briefs",
+      "titulo": "Shorts & Briefs",
+      "descricao_html": "<p>The everyday layer. High-waisted, seamless under clothes, and engineered with an anti-roll waistband that holds through a full day of sitting.</p>"
+    },
+    {
+      "handle": "waist-and-back",
+      "titulo": "Waist & Back",
+      "descricao_html": "<p>Adjustable compression for the days you want more hold — plus back support that makes standing all day easier.</p>"
+    }
+  ],
+
+  "produtos": [
+    {
+      "handle": "everyday-sculpting-bodysuit",
+      "titulo": "Anchora Everyday Sculpting Bodysuit",
+      "tipo": "Shapewear",
+      "tags": ["Bodysuit", "Tummy Control", "Everyday"],
+      "colecao": "bodysuits",
+      "preco": "44.99",
+      "de": "89.99",
+      "sku": "AN-BS-01",
+      "status": "active",
+      "descricao_html": "<p>A seamless, full-coverage bodysuit built around one problem: shapewear that rolls down the moment you sit.</p><p>The waistband carries a continuous silicone grip band on the inside, and two flexible steel bones sit along the lower back. Together they stop the fabric from folding over on itself when you bend or sit. The body is a single seamless knit, so nothing prints through a fitted dress.</p><ul><li><strong>Silicone grip waistband</strong> — holds position through a full day of sitting, so it doesn't fold into a roll at your waist.</li><li><strong>Two flexible back bones</strong> — keep the back panel flat instead of bunching under the bra line.</li><li><strong>Seamless knit body</strong> — no edges printing through clothes.</li><li><strong>Gusset opening</strong> — bathroom breaks without undressing.</li><li><strong>Medium compression</strong> — smooths without cutting off circulation.</li></ul><p>Wear it under a dress, a fitted top, or on its own with high-waisted jeans. Machine washable in a mesh bag, air dry.</p>",
+      "seo_titulo": "Everyday Sculpting Bodysuit — Anti-Roll Tummy Control | Anchora",
+      "seo_descricao": "Seamless shaping bodysuit with a silicone grip waistband and flexible back bones, so it stays put instead of rolling down. Medium compression, gusset opening. 30-day fit guarantee.",
+      "pdp": {
+        "eyebrow": "The one that stays put",
+        "lede": "You shouldn't have to reach into your waistband every twenty minutes to pull your shapewear back down.",
+        "proof": "It rolls down the second you sit down",
+        "season": "New-season fit event"
+      },
+      "imagens": []
+    },
+    {
+      "handle": "zip-front-easy-off-bodysuit",
+      "titulo": "Anchora Zip-Front Easy-Off Bodysuit",
+      "tipo": "Shapewear",
+      "tags": ["Bodysuit", "Front Zip", "Easy On"],
+      "colecao": "bodysuits",
+      "preco": "49.99",
+      "de": "99.99",
+      "sku": "AN-BS-02",
+      "status": "active",
+      "descricao_html": "<p>Same shaping as our Everyday bodysuit, with a full-length front zip — because the second-most common complaint about shapewear isn't how it feels, it's getting into it.</p><p>The zip runs from the neckline to the gusset behind a covered placket, so there's no hardware showing under clothes. You step in, zip up, and you're done — no shoulder-dislocating pull-over routine.</p><ul><li><strong>Full-length covered zip</strong> — on and off in seconds, no wrestling.</li><li><strong>Silicone grip waistband</strong> — same anti-roll construction as the Everyday.</li><li><strong>Adjustable straps</strong> — set the torso length to your height instead of living with it riding up under the bust.</li><li><strong>Medium-firm compression</strong> — a step up from the Everyday.</li></ul><p>The one to pack for a trip, or to reach for on a day with a tight schedule.</p>",
+      "seo_titulo": "Zip-Front Easy-Off Shaping Bodysuit | Anchora",
+      "seo_descricao": "Front-zip shaping bodysuit that goes on and off in seconds. Silicone grip waistband, adjustable straps, medium-firm compression. 30-day fit guarantee.",
+      "pdp": {
+        "eyebrow": "On in seconds, off in seconds",
+        "lede": "The shaping you want, without the five-minute struggle to get into it.",
+        "proof": "Most shapewear is a cardio workout to put on",
+        "season": "New-season fit event"
+      },
+      "imagens": []
+    },
+    {
+      "handle": "open-bust-full-body-shaper",
+      "titulo": "Anchora Open-Bust Full Body Shaper",
+      "tipo": "Shapewear",
+      "tags": ["Bodysuit", "Open Bust", "Firm Control"],
+      "colecao": "bodysuits",
+      "preco": "54.99",
+      "de": "109.99",
+      "sku": "AN-BS-03",
+      "status": "active",
+      "descricao_html": "<p>An open-bust shaper for the days you want firm hold and your own bra.</p><p>Because there's no built-in cup, you keep the fit and support you already trust, and the shaper does one job: smoothing from under the bust to mid-thigh in one uninterrupted line. Adjustable straps let you set the torso length, which is what stops the top edge from rolling under the bust on shorter frames.</p><ul><li><strong>Open bust</strong> — wear it with the bra that already fits you.</li><li><strong>Adjustable straps</strong> — set the torso length instead of fighting a fixed one.</li><li><strong>Firm compression through the midsection</strong> — for fitted dresses and events.</li><li><strong>Mid-thigh legs with silicone hem</strong> — no ride-up, no chafing.</li></ul><p>The one for a wedding, a gala, or any night in a dress you want to sit down in.</p>",
+      "seo_titulo": "Open-Bust Full Body Shaper — Firm Control | Anchora",
+      "seo_descricao": "Open-bust full body shaper with adjustable straps and silicone-hem mid-thigh legs. Firm compression, wear with your own bra. 30-day fit guarantee.",
+      "pdp": {
+        "eyebrow": "For the dress you want to sit down in",
+        "lede": "Firm hold from under the bust to mid-thigh, in one uninterrupted line — with the bra you already trust.",
+        "proof": "Torso length too short, rolls under the bust",
+        "season": "Wedding & event season"
+      },
+      "imagens": []
+    },
+    {
+      "handle": "anti-roll-high-waist-shorts",
+      "titulo": "Anchora Anti-Roll High-Waist Shaping Shorts",
+      "tipo": "Shapewear",
+      "tags": ["Shorts", "Anti-Roll", "Everyday"],
+      "colecao": "shorts-and-briefs",
+      "preco": "34.99",
+      "de": "69.99",
+      "sku": "AN-SH-01",
+      "status": "active",
+      "descricao_html": "<p>The everyday pair, built around the waistband instead of around the compression.</p><p>Most shaping shorts fail in the same place: the top edge folds over when you sit. These use a wide silicone grip band inside the waistband plus two short flexible bones at the back, so the edge stays flat instead of rolling into a ridge under your clothes.</p><ul><li><strong>Wide silicone grip band</strong> — the waistband stays where you set it.</li><li><strong>Two flexible back bones</strong> — stop the classic sit-down fold.</li><li><strong>Silicone leg hem</strong> — no ride-up, no thigh chafing under dresses.</li><li><strong>Seamless front panel</strong> — invisible under fitted fabric.</li><li><strong>Medium compression</strong> — comfortable for all-day wear.</li></ul><p>The pair most customers end up buying in multiples. Machine washable in a mesh bag.</p>",
+      "seo_titulo": "Anti-Roll High-Waist Shaping Shorts | Anchora",
+      "seo_descricao": "High-waisted shaping shorts with a silicone grip waistband and flexible back bones that stop the roll-down. Silicone leg hem prevents ride-up. 30-day fit guarantee.",
+      "pdp": {
+        "eyebrow": "The everyday pair",
+        "lede": "Built around the one thing that makes women give up on shapewear: the waistband that folds over when you sit.",
+        "proof": "It rolls down the second you sit down",
+        "season": "New-season fit event"
+      },
+      "imagens": []
+    },
+    {
+      "handle": "seamless-tummy-control-brief-3-pack",
+      "titulo": "Anchora Seamless Tummy Control Brief — 3 Pack",
+      "tipo": "Shapewear",
+      "tags": ["Briefs", "Multipack", "Everyday"],
+      "colecao": "shorts-and-briefs",
+      "preco": "39.99",
+      "de": "79.99",
+      "sku": "AN-BR-01",
+      "status": "active",
+      "descricao_html": "<p>Three pairs of the daily brief, so you always have a clean one.</p><p>A high-waisted seamless brief with light-to-medium compression through the front panel and a silicone-lined top edge. Cut wide enough at the waist that it smooths instead of creating a line above it — the mistake most cheap briefs make.</p><ul><li><strong>Three pairs</strong> — black, beige and brown, so it disappears under any fabric.</li><li><strong>Silicone-lined top edge</strong> — no roll, no dig.</li><li><strong>Wide waist panel</strong> — smooths instead of pinching a line above the waistband.</li><li><strong>Breathable cotton gusset</strong> — comfortable for daily wear.</li><li><strong>Light-medium compression</strong> — the pair for regular days, not events.</li></ul>",
+      "seo_titulo": "Seamless Tummy Control Briefs — 3 Pack | Anchora",
+      "seo_descricao": "Three high-waisted seamless tummy control briefs with silicone-lined edges and a wide waist panel. Black, beige and brown. 30-day fit guarantee.",
+      "pdp": {
+        "eyebrow": "Three pairs, every day",
+        "lede": "The pair you actually reach for on a normal Tuesday — in three colours so there's always a clean one.",
+        "proof": "It digs in / cuts off circulation",
+        "season": "New-season fit event"
+      },
+      "imagens": []
+    },
+    {
+      "handle": "mid-thigh-slimming-shaper",
+      "titulo": "Anchora Mid-Thigh Slimming Shaper",
+      "tipo": "Shapewear",
+      "tags": ["Shorts", "Thigh Slimmer", "Anti-Chafing"],
+      "colecao": "shorts-and-briefs",
+      "preco": "37.99",
+      "de": "75.99",
+      "sku": "AN-SH-02",
+      "status": "active",
+      "descricao_html": "<p>Longer legs for dresses and skirts, with the chafing problem solved.</p><p>The leg ends mid-thigh with a wide silicone hem that grips skin instead of sliding, which is what keeps the leg from creeping up and bunching between the thighs after twenty minutes of walking.</p><ul><li><strong>Wide silicone leg hem</strong> — the leg stays down, so it doesn't ride up and bunch.</li><li><strong>Anti-chafing coverage</strong> — a full mid-thigh panel between the legs.</li><li><strong>Silicone grip waistband</strong> — same anti-roll waist as the rest of the line.</li><li><strong>Medium compression</strong> — smooths the hip-to-thigh line under a dress.</li></ul><p>The pair for summer dresses and long days on your feet.</p>",
+      "seo_titulo": "Mid-Thigh Slimming Shaper — Anti-Chafing | Anchora",
+      "seo_descricao": "Mid-thigh shaping shorts with a wide silicone leg hem that stops ride-up and chafing. Silicone grip waistband, medium compression. 30-day fit guarantee.",
+      "pdp": {
+        "eyebrow": "For dresses and long days",
+        "lede": "Mid-thigh coverage that stays down instead of creeping up and bunching after the first twenty minutes.",
+        "proof": "It rolls down the second you sit down",
+        "season": "New-season fit event"
+      },
+      "imagens": []
+    },
+    {
+      "handle": "adjustable-3-hook-waist-trainer",
+      "titulo": "Anchora Adjustable 3-Hook Waist Trainer",
+      "tipo": "Shapewear",
+      "tags": ["Waist Trainer", "Adjustable", "Firm Control"],
+      "colecao": "waist-and-back",
+      "preco": "42.99",
+      "de": "85.99",
+      "sku": "AN-WT-01",
+      "status": "active",
+      "descricao_html": "<p>Three rows of hook-and-eye closure, so the compression is a setting you choose instead of a fixed guess.</p><p>Start on the outermost row while you get used to it, move inward as it settles. A breathable cotton-lined interior sits against the skin, and flexible bones through the body keep the band from folding at the waist when you sit.</p><ul><li><strong>3 rows of hooks</strong> — three compression levels in one garment.</li><li><strong>Cotton-lined interior</strong> — breathable against the skin for longer wear.</li><li><strong>Flexible bones</strong> — the band stays flat instead of folding.</li><li><strong>Wide back panel</strong> — noticeable support when standing for long periods.</li></ul><p>Wear it under a top or over a base layer. Not intended for sleeping or exercise.</p>",
+      "seo_titulo": "Adjustable 3-Hook Waist Trainer — Cotton Lined | Anchora",
+      "seo_descricao": "Waist trainer with three rows of hook-and-eye closure for three compression levels, breathable cotton lining and flexible bones. 30-day fit guarantee.",
+      "pdp": {
+        "eyebrow": "Compression you set yourself",
+        "lede": "Three rows of hooks, so the fit is a choice you make — not a guess the manufacturer made for you.",
+        "proof": "It digs in / cuts off circulation",
+        "season": "New-season fit event"
+      },
+      "imagens": []
+    },
+    {
+      "handle": "posture-support-shaping-vest",
+      "titulo": "Anchora Posture-Support Shaping Vest",
+      "tipo": "Shapewear",
+      "tags": ["Vest", "Back Support", "Everyday"],
+      "colecao": "waist-and-back",
+      "preco": "39.99",
+      "de": "79.99",
+      "sku": "AN-VS-01",
+      "status": "active",
+      "descricao_html": "<p>A shaping vest that does two jobs: smooths the bra-line area and pulls the shoulders back.</p><p>Crossed elastic panels across the upper back apply gentle tension that encourages the shoulders open, while the body smooths the band of fabric bunching most tops show at the bra line. It's the piece customers buy for long days at a desk or on their feet.</p><ul><li><strong>Crossed back panels</strong> — gentle tension that opens the shoulders.</li><li><strong>Smooths the bra line</strong> — removes the bunching most fitted tops reveal.</li><li><strong>Wide shoulder straps</strong> — no digging into the shoulders.</li><li><strong>Light-medium compression</strong> — designed for all-day wear, not for events.</li></ul><p>Not a medical device. For persistent back pain, see a professional.</p>",
+      "seo_titulo": "Posture-Support Shaping Vest — Smooths the Bra Line | Anchora",
+      "seo_descricao": "Shaping vest with crossed back panels that open the shoulders and smooth the bra line. Wide straps, light-medium compression. 30-day fit guarantee.",
+      "pdp": {
+        "eyebrow": "For long days",
+        "lede": "Smooths the bra line and gently pulls the shoulders back — the piece for a full day at a desk or on your feet.",
+        "proof": "It digs in / cuts off circulation",
+        "season": "New-season fit event"
+      },
+      "imagens": []
+    }
+  ],
+
+  "addons": [
+    {
+      "handle": "silicone-grip-refill-strips",
+      "titulo": "Silicone Grip Refill Strips",
+      "preco": "9.99",
+      "de": "14.99",
+      "sku": "AN-AD-01"
+    },
+    {
+      "handle": "delicates-wash-bag",
+      "titulo": "Delicates Wash Bag",
+      "preco": "7.99",
+      "de": "12.99",
+      "sku": "AN-AD-02"
+    },
+    {
+      "handle": "travel-pouch",
+      "titulo": "Anchora Travel Pouch",
+      "preco": "6.99",
+      "de": "11.99",
+      "sku": "AN-AD-03"
+    }
+  ],
+
+  "bump_pdp": {
+    "handle": "silicone-grip-refill-strips",
+    "titulo": "Add Silicone Grip Refill Strips",
+    "texto": "Adhesive silicone strips that restore the grip on any waistband as it wears in. Add for $9.99."
+  },
+
+  "paginas": [
+    {
+      "handle": "contact",
+      "titulo": "Contact Us",
+      "corpo_html": "<p>We answer every message within one business day.</p><p><strong>Email:</strong> support@anchora.com</p><p><strong>Hours:</strong> Monday to Friday, 9am to 6pm ET.</p><p>For questions about sizing, tell us your usual dress size and your height — torso length matters as much as waist measurement with shaping garments, and we'd rather get it right the first time.</p>"
+    },
+    {
+      "handle": "shipping-policy",
+      "titulo": "Shipping Policy",
+      "corpo_html": "<p><strong>Free standard shipping on orders over $55.</strong> Orders under $55 ship at a flat $5.95.</p><p><strong>Processing:</strong> orders are prepared within 1 to 3 business days.</p><p><strong>Delivery:</strong> standard shipping to the United States takes 10 to 18 business days after dispatch. You will receive a tracking number by email as soon as your parcel leaves our facility.</p><p>We ship to the United States and Canada. Delivery estimates exclude weekends and public holidays.</p>"
+    },
+    {
+      "handle": "refund-policy",
+      "titulo": "Refund Policy",
+      "corpo_html": "<p><strong>30-day fit guarantee.</strong> Shaping garments only work if they fit, and fit is hard to judge from a screen. If it isn't right, contact us within 30 days of delivery for a return authorisation.</p><p>Items must be unworn, unwashed and returned with original tags and hygiene liner intact. For hygiene reasons we cannot accept returns on garments that have been worn.</p><p>Refunds are issued to the original payment method within 5 to 10 business days of us receiving the return. Return shipping is the customer's responsibility unless the item arrived faulty or incorrect.</p>"
+    },
+    {
+      "handle": "privacy-policy",
+      "titulo": "Privacy Policy",
+      "corpo_html": "<p>We collect only what we need to process your order: name, shipping address, email and payment confirmation. Payment details are handled by our payment processor and never stored on our servers.</p><p>We use cookies and analytics to understand how the store is used and to measure advertising. You can opt out of marketing email at any time using the unsubscribe link in any message.</p><p>We do not sell personal data. To request a copy of your data or ask us to delete it, email support@anchora.com.</p>"
+    },
+    {
+      "handle": "terms-of-service",
+      "titulo": "Terms of Service",
+      "corpo_html": "<p>By placing an order you agree to these terms. Prices are in US dollars and may change without notice; the price at checkout is the price that applies.</p><p>Product images are representative. Colour may vary slightly between screens and production batches.</p><p>Anchora garments are apparel, not medical devices. They are not intended to diagnose, treat or prevent any condition. If you are pregnant, recovering from surgery, or have a circulatory condition, speak to a healthcare professional before wearing compression garments.</p><p>These terms are governed by the laws of the United States.</p>"
+    }
+  ],
+
+  "menu": [
+    { "tipo": "frontpage", "titulo": "Home" },
+    { "tipo": "collection", "handle": "bodysuits", "titulo": "Bodysuits" },
+    { "tipo": "collection", "handle": "shorts-and-briefs", "titulo": "Shorts & Briefs" },
+    { "tipo": "collection", "handle": "waist-and-back", "titulo": "Waist & Back" }
+  ],
+
+  "tema": { "settings": {} }
+}

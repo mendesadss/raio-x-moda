@@ -1,0 +1,74 @@
+{
+ "termos": [
+  "womens clothing",
+  "mens clothing",
+  "shapewear",
+  "linen dress",
+  "cargo pants"
+ ],
+ "geo": "US",
+ "gerado_em": "2026-08-01",
+ "janela_12m": {
+  "erro": "BOTAO DE EXPORT NAO ENCONTRADO — diagnostico salvo em c:\\Users\\nican\\OneDrive\\Documentos\\MENDES\\Mendes OS\\global-brand\\Pesquisa Mentorados\\Raio-X Moda\\dados\\trends-12m-US-debug.json e c:\\Users\\nican\\OneDrive\\Documentos\\MENDES\\Mendes OS\\global-brand\\Pesquisa Mentorados\\Raio-X Moda\\dados\\trends-12m-US-debug.jpg"
+ },
+ "janela_5y": {
+  "csv": "c:\\Users\\nican\\OneDrive\\Documentos\\MENDES\\Mendes OS\\global-brand\\Pesquisa Mentorados\\Raio-X Moda\\dados\\trends-5y-US.csv",
+  "termos": [
+   {
+    "termo": "womens clothing",
+    "direcao": "estavel",
+    "razao": 0.89,
+    "media_primeiros_90d": 15.5,
+    "media_ultimos_90d": 13.7,
+    "pico": {
+     "data": "2021-11-28",
+     "valor": 18
+    }
+   },
+   {
+    "termo": "mens clothing",
+    "direcao": "estavel",
+    "razao": 0.91,
+    "media_primeiros_90d": 15,
+    "media_ultimos_90d": 13.7,
+    "pico": {
+     "data": "2021-11-21",
+     "valor": 24
+    }
+   },
+   {
+    "termo": "shapewear",
+    "direcao": "crescente",
+    "razao": 1.48,
+    "media_primeiros_90d": 12.3,
+    "media_ultimos_90d": 18.2,
+    "pico": {
+     "data": "2026-04-12",
+     "valor": 38
+    }
+   },
+   {
+    "termo": "linen dress",
+    "direcao": "crescente",
+    "razao": 14.78,
+    "media_primeiros_90d": 2.8,
+    "media_ultimos_90d": 40.9,
+    "pico": {
+     "data": "2026-04-12",
+     "valor": 100
+    }
+   },
+   {
+    "termo": "cargo pants",
+    "direcao": "crescente",
+    "razao": 1.62,
+    "media_primeiros_90d": 24.5,
+    "media_ultimos_90d": 39.7,
+    "pico": {
+     "data": "2026-04-12",
+     "valor": 89
+    }
+   }
+  ]
+ }
+}

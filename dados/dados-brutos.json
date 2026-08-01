@@ -1,0 +1,692 @@
+{
+  "pesquisa": "Raio-X Moda — feminino vs masculino (mentorado Elton, iniciante)",
+  "snapshot_em": "2026-08-01",
+  "escopo": "nicho",
+  "modo": "profundo",
+  "direcao": "direcionada (operador iniciante, orcamento R$3-5k, mercado a decidir por assimetria)",
+  "mercado_recomendado": {
+    "pais": "US",
+    "idioma": "ingles",
+    "moeda": "USD"
+  },
+  "benchmark_irp": {
+    "fonte": "IRP Commerce — ecommerce market data",
+    "mes": "junho/2026",
+    "setor": "Fashion, Clothing & Accessories",
+    "conversao_pct": 1.7,
+    "aov_gbp": 85.58,
+    "aov_usd_aprox": 108.0,
+    "cpa_pct_receita": 10.62,
+    "mercado_geral": {
+      "conversao_pct": 2.03,
+      "aov_gbp": 127.06,
+      "cpa_pct": 9.34
+    },
+    "cpm_cpc_apparel": {
+      "cpm_usd": 9.23,
+      "cpc_usd": 0.45,
+      "fonte": "benchmarks publicos Meta 2026"
+    },
+    "nota": "CPA de 10,62% da receita e o mais alto entre os setores medidos, junto com Health (10,98%). Moda e um dos setores mais caros de adquirir cliente."
+  },
+  "tamanho_mercado_meta": {
+    "metodo": "Ad Library — contagem de anuncios ATIVOS por termo (MCP oficial, por criativo que casa a palavra-chave) e Ad Library publica (contador por palavra-chave). Os dois nao sao comparaveis entre si, mas cada um e consistente internamente.",
+    "mcp_oficial_us": {
+      "womens clothing": 7213,
+      "mens clothing": 2749,
+      "tummy control": 10865,
+      "shapewear bodysuit": 1522,
+      "wide leg pants women": 3065,
+      "linen shirt men": 1734,
+      "stretch dress shirt": 2816,
+      "mens joggers": 332,
+      "posture corrector shirt men": 1,
+      "clothes for women over 50": 164199,
+      "big and tall men shirt": 6857,
+      "dress with pockets": 256036
+    },
+    "contaminacao_declarada": [
+      "'clothes for women over 50' (164.199), 'big and tall men shirt' (6.857), 'stretch dress shirt' (2.816) e 'dress with pockets' (256.036) vieram DOMINADOS por anuncios de romance/novels (Novels Lover, Heartbeat Reads, 5Novel, 6Novel, Dark Romance Fiction) e apps de fitness. O matching largo da Ad Library cruza vocabulario de moda com o de ficcao romantica. Esses numeros NAO representam o mercado de moda e nao foram usados em nenhuma conclusao.",
+      "'womens clothing' e 'mens clothing' trazem bazar local (garage sale, flea market, boutique de bairro) e marketplace (Temu, SHEIN). Usados so como ordem de grandeza."
+    ],
+    "adlib_publica_us": {
+      "feminino": {
+        "tummy control bodysuit": 570,
+        "shapewear for women": 50000,
+        "linen dress women": 1800,
+        "wide leg pants women": 3100,
+        "dress with pockets women": 50000
+      },
+      "masculino": {
+        "linen shirt men": 1700,
+        "stretch dress shirt men": 790,
+        "cargo pants men": 1200,
+        "mens joggers": 330,
+        "big and tall mens clothing": 320
+      },
+      "nota": "50000 e o TETO do contador da Ad Library publica, nao o valor real. 'shapewear for women' saturou o contador; nenhum termo masculino chegou perto.",
+      "soma_limpa_feminino": 5470,
+      "soma_limpa_masculino": 4340,
+      "leitura": "Excluindo os dois termos femininos que bateram o teto, os termos limpos ficam proximos (5.470 vs 4.340). A assimetria real aparece quando se inclui shapewear, que sozinho satura o contador de 50 mil."
+    }
+  },
+  "momentum_trends": {
+    "fonte": "Google Trends via trends-playwright.js, serie semanal de 5 anos (2021-08 a 2026-07), geo US",
+    "janela_12m_isolada": "NAO OBTIDA — botao de export do Trends nao encontrado na janela de 12 meses. Contornado calculando a media dos ultimos 12 meses a partir da propria serie de 5 anos (mesmo dado, mesma fonte).",
+    "correcao_metodologica": "A classificacao automatica do script (razao primeiros-90d vs ultimos-90d) deu 'crescente' para shapewear (1,48x), linen dress (14,78x) e cargo pants (1,62x). Essa leitura esta CONTAMINADA POR SAZONALIDADE: as duas janelas caem em estacoes diferentes do ano. Refeito a mao comparando 12m vs 12m e o pico anual de cada ano.",
+    "termos": {
+      "womens clothing": {
+        "direcao_12m_vs_12m": "estavel",
+        "razao": 1.06,
+        "pico_por_ano": {
+          "2022": 17,
+          "2023": 15,
+          "2024": 16,
+          "2025": 14,
+          "2026": 16
+        },
+        "valor_jul_2026": 13
+      },
+      "mens clothing": {
+        "direcao_12m_vs_12m": "estavel",
+        "razao": 1.04,
+        "pico_por_ano": {
+          "2022": 21,
+          "2023": 20,
+          "2024": 24,
+          "2025": 21,
+          "2026": 15
+        },
+        "valor_jul_2026": 13,
+        "nota": "amplitude do pico anual CAINDO desde 2024 (24 -> 15), unico termo com essa direcao"
+      },
+      "shapewear": {
+        "direcao_12m_vs_12m": "crescente",
+        "razao": 1.25,
+        "pico_por_ano": {
+          "2022": 20,
+          "2023": 19,
+          "2024": 17,
+          "2025": 16,
+          "2026": 38
+        },
+        "valor_jul_2026": 12,
+        "nota": "pico anual mais que dobrou em 2026 (16 -> 38)"
+      },
+      "linen dress": {
+        "direcao_12m_vs_12m": "crescente",
+        "razao": 2.38,
+        "pico_por_ano": {
+          "2022": 9,
+          "2023": 13,
+          "2024": 19,
+          "2025": 20,
+          "2026": 100
+        },
+        "valor_jul_2026": 14,
+        "nota": "pico anual 5x em 2026; crescimento estrutural real, mas altissima sazonalidade"
+      },
+      "cargo pants": {
+        "direcao_12m_vs_12m": "crescente",
+        "razao": 1.24,
+        "pico_por_ano": {
+          "2022": 46,
+          "2023": 52,
+          "2024": 39,
+          "2025": 32,
+          "2026": 89
+        },
+        "valor_jul_2026": 25
+      }
+    },
+    "sazonalidade": {
+      "mes_de_pico": "abril (semana de 12/04/2026 e o pico dos 3 termos de produto)",
+      "vale": "julho a agosto",
+      "situacao_hoje": "ESTAMOS NO VALE. Em 26/07/2026 shapewear marcou 12 (contra pico 38), linen dress 14 (contra 100) e cargo pants 25 (contra 89).",
+      "implicacao": "Quem entra agora testa na baixa estacao. A janela de preparacao correta e montar entre agosto e dezembro para escalar de fevereiro a abril de 2027."
+    },
+    "keyword_planner": "NAO OBTIDO — volume absoluto de busca exigiria Google Ads Keyword Planner (config em ~/.google-ads/google-ads.yaml). Nao rodado nesta pesquisa. Impacto: temos a curva relativa e a direcao, mas nao o volume absoluto por pais."
+  },
+  "lojas": [
+    {
+      "slug": "celsior",
+      "nome": "Celsior",
+      "dominio": "celsior-shop.com",
+      "page_id": "671788889357505",
+      "lado": "feminino",
+      "categoria": "legging / short modelador (shapewear ativo)",
+      "produto_campeao": "POWERCELLS 3D Metabolic Booster Leggings",
+      "midia_paga": {
+        "ativos": 769,
+        "historico": 1406,
+        "sobrevivencia_pct": 54.7,
+        "amostra": 50,
+        "janela_dias": 1.75,
+        "ads_por_dia": 28.6,
+        "rajada": false,
+        "titulos_distintos": 1,
+        "duplicacao": 50.0,
+        "unicos_por_semana": 4,
+        "criativo_dominante": "Buy 1, Get 1 FREE leggings",
+        "longevidade_campeao": "não obtido — os 50 ativos mais recentes cobrem so 1,75 dia de criacao (a API retorna por recencia, nao por antiguidade). Com 769 ativos e ritmo de ~28/dia, o estoque ativo cobre da ordem de 27 dias de criacao."
+      },
+      "catalogo": {
+        "produtos": 19,
+        "preco_min": 9.9,
+        "preco_mediana": 69.9,
+        "preco_max": 79.99,
+        "primeiro_produto": "2025-07-24"
+      },
+      "stack": [
+        "Klaviyo",
+        "Klarna",
+        "Shop Pay",
+        "upCart",
+        "Microsoft Clarity",
+        "TikTok",
+        "Pinterest",
+        "gtag"
+      ],
+      "bnpl": "Klarna + Shop Pay",
+      "social": "NENHUM perfil linkado no site — operacao 100% trafego pago",
+      "wayback": "NAO OBTIDO (CDX respondeu 503 em 3 tentativas)",
+      "idade_operacao": "ativa desde jul/2025 (~1 ano, 1º produto)"
+    },
+    {
+      "slug": "lilylove",
+      "nome": "Lily Love",
+      "dominio": "lilylove.com",
+      "page_id": "384300651426140",
+      "lado": "feminino",
+      "categoria": "shapewear + vestido + pijama (moda feminina ampla)",
+      "produto_campeao": "Colombianas Shapewear Tummy Control Bodysuit",
+      "midia_paga": {
+        "ativos": 222,
+        "historico": 294,
+        "sobrevivencia_pct": 75.5,
+        "amostra": 25,
+        "janela_dias": 1.34,
+        "ads_por_dia": 18.7,
+        "rajada": false,
+        "titulos_distintos": 9,
+        "duplicacao": 2.8,
+        "unicos_por_semana": 47,
+        "criativo_dominante": "(6 Pack) High-Waisted Cross Front Shaping Panties",
+        "longevidade_campeao": "não obtido — amostra de 25 cobre 1,34 dia (retorno por recencia).",
+        "nota": "roda criativo em ESPANHOL ('No esperes', 'Flash sale') junto com o ingles — sinal de teste no publico hispanico dos EUA"
+      },
+      "catalogo": {
+        "produtos": 208,
+        "preco_min": 7.99,
+        "preco_mediana": 34.99,
+        "preco_max": 77.98,
+        "primeiro_produto": "2024-06-27"
+      },
+      "stack": [
+        "Loox",
+        "Okendo",
+        "ReCharge",
+        "Vitals",
+        "Afterpay",
+        "Pinterest",
+        "gtag"
+      ],
+      "bnpl": "Afterpay",
+      "social": "NENHUM perfil linkado no site — operacao 100% trafego pago",
+      "wayback": "NAO OBTIDO (CDX 503)",
+      "idade_operacao": "ativa desde jun/2024 (~2 anos e 1 mês, 1º produto)",
+      "nota_stack": "Vitals + ReCharge + Okendo sao apps pagos caros — marcador de porte real, nao de loja de teste"
+    },
+    {
+      "slug": "oglmove",
+      "nome": "OGLmove",
+      "dominio": "oglmove.com",
+      "page_id": "110340444204703",
+      "lado": "feminino",
+      "categoria": "loungewear / tops femininos",
+      "produto_campeao": "Boatneck Batwing Sleeve Side Ruched Top",
+      "midia_paga": {
+        "ativos": 772,
+        "historico": 31475,
+        "sobrevivencia_pct": 2.5,
+        "amostra": 15,
+        "janela_dias": 1.23,
+        "ads_por_dia": 12.2,
+        "rajada": false,
+        "titulos_distintos": 1,
+        "duplicacao": 15.0,
+        "unicos_por_semana": 5.7,
+        "criativo_dominante": "Cozy texture. Luxurious feel.",
+        "longevidade_campeao": "não obtido — amostra de 15 cobre 1,23 dia.",
+        "nota": "amostra de 15 subestima o ritmo real: com 772 ativos e 31.475 no historico, o volume diario e muito maior que 12"
+      },
+      "catalogo": {
+        "produtos": 250,
+        "preco_min": 9.9,
+        "preco_mediana": 89.0,
+        "preco_max": 135.0,
+        "primeiro_produto": "2026-05"
+      },
+      "stack": [
+        "Judge.me",
+        "Klarna",
+        "TikTok",
+        "Pinterest",
+        "gtag"
+      ],
+      "bnpl": "Klarna",
+      "social": "instagram.com/ogl_move, tiktok.com/@oglmove.official, youtube.com/@oglmove_official",
+      "wayback": "NAO OBTIDO (CDX 503)",
+      "idade_operacao": "ativa desde antes de mai/2026 — o catálogo foi republicado nessa data, mas 31.475 anúncios no histórico não cabem em 3 meses (provável replataforma; idade real não confirmada)",
+      "dados_nao_obtidos_loja": [],
+      "trafego_similarweb": "NAO CONFIAVEL. O raspador extraiu \"1.4M\" do widget \"Compare this site to\", mas a mesma pagina mostra \"No Data Available\" em Global Rank, Country Rank e Category Rank. Um site de 1,4M de visitas seria rankeado (a Fioboc, com 114K, esta em #258.574). Numero DESCARTADO na revisao de qualidade; faturamento estimado por proxy de midia."
+    },
+    {
+      "slug": "aelidice",
+      "nome": "Aelidice",
+      "dominio": "aelidice.com",
+      "page_id": "794310263768235",
+      "lado": "feminino",
+      "categoria": "moda feminina generica (Clothing & Accessories)",
+      "produto_campeao": "Plus Size Tummy Control 2-Piece Swimsuit Set",
+      "midia_paga": {
+        "ativos": 61,
+        "historico": 1697,
+        "sobrevivencia_pct": 3.6,
+        "amostra": 15,
+        "janela_dias": 1.57,
+        "ads_por_dia": 9.5,
+        "rajada": false,
+        "titulos_distintos": 0,
+        "duplicacao": null,
+        "unicos_por_semana": null,
+        "criativo_dominante": "todos os criativos da amostra vieram SEM link title (video/imagem pura)",
+        "longevidade_campeao": "não obtido — amostra de 15 cobre 1,57 dia."
+      },
+      "catalogo": {
+        "produtos": 250,
+        "preco_min": 9.99,
+        "preco_mediana": 30.99,
+        "preco_max": 249.99,
+        "primeiro_produto": "2026-07"
+      },
+      "stack": [
+        "Klarna",
+        "GTM",
+        "TikTok",
+        "Pinterest"
+      ],
+      "bnpl": "Klarna",
+      "social": "NENHUM perfil linkado no site — operacao 100% trafego pago",
+      "wayback": "SEM CAPTURA no Wayback (CDX retornou lista vazia) — confirma dominio muito novo",
+      "idade_operacao": "ativa desde jul/2026 (~1 mês, 1º produto) · sem nenhuma captura no Wayback, confirma domínio recém-criado"
+    },
+    {
+      "slug": "angelcurves",
+      "nome": "Angel Curves",
+      "dominio": "angelcurves.com",
+      "page_id": "489534774516906",
+      "lado": "feminino",
+      "categoria": "fajas colombianas / shapewear de compressao forte",
+      "produto_campeao": "Extreme Waist Trainer 3 Hook Black",
+      "midia_paga": {
+        "ativos": 85,
+        "historico": 85,
+        "sobrevivencia_pct": 100.0,
+        "amostra": 15,
+        "janela_dias": 51.1,
+        "ads_por_dia": 0.29,
+        "rajada": false,
+        "titulos_distintos": 7,
+        "duplicacao": 2.1,
+        "unicos_por_semana": 1.0,
+        "criativo_dominante": "Best Selling Shapewear / Hourglass Bodysuit / 100% authentic Colombian Fajas",
+        "longevidade_campeao": "51 dias confirmados — criativo criado em 11/06/2026 continua ativo. É a Única loja da amostra com longevidade de campeão comprovada.",
+        "nota": "sobrevivencia 100% (85 ativos = 85 historico) significa que a Meta nao registra nenhum anuncio desativado dessa pagina. Operacao de baixo volume e alta durabilidade — o oposto do metodo de queima."
+      },
+      "catalogo": {
+        "produtos": 76,
+        "preco_min": 15.0,
+        "preco_mediana": 59.0,
+        "preco_max": 125.0,
+        "primeiro_produto": "2015-07"
+      },
+      "stack": [
+        "Judge.me",
+        "Stamped",
+        "Klaviyo",
+        "Postscript",
+        "Triple Whale",
+        "upCart",
+        "AfterPay",
+        "TikTok",
+        "Pinterest",
+        "GTM"
+      ],
+      "bnpl": "AfterPay",
+      "social": "instagram.com/angelcurves, tiktok.com/@angelcurves",
+      "wayback": "primeira captura 2003-03 — dominio MUITO mais antigo que o catalogo (2015). Provavel dominio reaproveitado/comprado usado; nao significa 23 anos de operacao de moda.",
+      "idade_operacao": "ativa desde jul/2015 (~11 anos, 1º produto) · domínio bem mais antigo no Wayback (2003) — provável domínio reaproveitado",
+      "nota_stack": "Triple Whale + Postscript + Stamped + Klaviyo = stack cara de marca madura, nao de dropshipper iniciante"
+    },
+    {
+      "slug": "bbeuu",
+      "nome": "BBEUU",
+      "dominio": "bbeuu.com",
+      "page_id": "928823133639098",
+      "lado": "feminino",
+      "categoria": "shapewear (butt enhancer / tummy control)",
+      "produto_campeao": "Seamless High Waisted Shaping Shorts",
+      "midia_paga": {
+        "ativos": 42,
+        "historico": 42,
+        "sobrevivencia_pct": 100.0,
+        "amostra": 25,
+        "janela_dias": 1.06,
+        "ads_por_dia": 23.6,
+        "rajada": false,
+        "titulos_distintos": 8,
+        "duplicacao": 3.1,
+        "unicos_por_semana": 52.8,
+        "criativo_dominante": "🍑 Buy 2 Get 1 Free Butt Enhancer & Tummy Control Shapewear",
+        "longevidade_campeao": "não obtido — amostra de 25 cobre 1,06 dia. Sobrevivencia 100% sugere que nenhum anuncio foi desativado ainda, coerente com operacao de 4 meses.",
+        "copy_literal": [
+          "tames waist flab and optimizes your waist-to-hip proportion",
+          "Instant Tummy Control & Lifted Butt",
+          "Steel Bone Anti-Roll High Waist Shape Shorts",
+          "gentle compression, suitable for daily all-day wear",
+          "Front zipper shaping bodysuit offers simple putting on and taking off"
+        ]
+      },
+      "catalogo": {
+        "produtos": 75,
+        "preco_min": 9.99,
+        "preco_mediana": 24.99,
+        "preco_max": 99.99,
+        "primeiro_produto": "2026-04"
+      },
+      "stack": [
+        "GemPages",
+        "gtag"
+      ],
+      "bnpl": "nao detectado",
+      "social": "instagram.com/bbeuu_co, youtube.com/@bbeuu",
+      "wayback": "NAO OBTIDO (CDX 503)",
+      "idade_operacao": "ativa desde abr/2026 (~4 meses, 1º produto)",
+      "nota_stack": "stack MINIMA (so GemPages + gtag) — e o perfil mais proximo do que um iniciante consegue montar"
+    },
+    {
+      "slug": "fioboc",
+      "nome": "Fioboc",
+      "dominio": "fioboc.com",
+      "page_id": "106234847914354",
+      "lado": "masculino",
+      "categoria": "camisa/polo/calca masculina de tecido tecnico (wrinkle-free, stretch)",
+      "produto_campeao": "Weekend Piqué Split Hem Pocket Polo",
+      "midia_paga": {
+        "ativos": 267,
+        "historico": 67467,
+        "sobrevivencia_pct": 0.4,
+        "amostra": 25,
+        "janela_dias": 0.147,
+        "ads_por_dia": null,
+        "rajada": true,
+        "titulos_distintos": 16,
+        "duplicacao": 1.6,
+        "unicos_por_semana": null,
+        "criativo_dominante": "Comfort That Looks Put Together / Unlock up to 80% OFF now / Wrinkle-Free Comfort",
+        "longevidade_campeao": "não obtido — a amostra de 25 anúncios subiu em 3,5 horas (rajada), então cobre 0 dias de histórico. A API devolve por recência e não permite ordenar por antiguidade, então o número de dias no ar do campeão não foi determinado.",
+        "nota": "67.467 anuncios no historico com apenas 267 ativos = metodo de queima industrial. Encontrado tambem template DPA quebrado ('{{product.name}}' nao renderizado) em 3 anuncios ativos."
+      },
+      "catalogo": {
+        "produtos": 250,
+        "preco_min": 3.99,
+        "preco_mediana": 55.25,
+        "preco_max": 200.0,
+        "primeiro_produto": "2024-03"
+      },
+      "stack": [
+        "Okendo",
+        "Microsoft Clarity",
+        "TikTok",
+        "GTM",
+        "gtag"
+      ],
+      "bnpl": "nao detectado",
+      "social": "instagram.com/fioboc_official, tiktok.com/@fioboc_official, youtube.com/channel",
+      "wayback": "NAO OBTIDO (CDX 503)",
+      "idade_operacao": "ativa desde mar/2024 (~2 anos e 5 meses, 1º produto)"
+    },
+    {
+      "slug": "mentalmens",
+      "nome": "Mentalmens",
+      "dominio": "mentalmens.com",
+      "page_id": "874121785780923",
+      "lado": "masculino",
+      "categoria": "conjunto masculino (two-piece set) e camisa de linho",
+      "produto_campeao": "Mens Casual Two Piece Set (polo e calça)",
+      "midia_paga": {
+        "ativos": 135,
+        "historico": 932,
+        "sobrevivencia_pct": 14.5,
+        "amostra": 50,
+        "janela_dias": 1.19,
+        "ads_por_dia": 42.0,
+        "rajada": false,
+        "titulos_distintos": 3,
+        "duplicacao": 16.7,
+        "unicos_por_semana": 17.6,
+        "criativo_dominante": "Casual. Confident. Classy. — Men's Two-Piece Set",
+        "longevidade_campeao": "não obtido — amostra de 50 cobre 1,19 dia.",
+        "nota": "roda cluster de 2 paginas (Mentalmens.com 874121785780923 e MentalmensShop 625845107272632, esta com 135 ativos proprios) — estrutura anti-ban classica"
+      },
+      "catalogo": {
+        "produtos": null,
+        "erro": "products.json redireciona para a home (bloqueio anti-bot). Catálogo lido parcialmente pela home com navegador real",
+        "preco_min": 21.99,
+        "preco_mediana": 64.99,
+        "preco_max": 136.99,
+        "primeiro_produto": null,
+        "nota": "faixa de preço lida da vitrine da home (10 preços distintos), não do catálogo completo"
+      },
+      "stack": "NÃO OBTIDO — o HTML da home carrega por JS e não expôs marcadores de app no fonte",
+      "bnpl": "NAO OBTIDO",
+      "social": "não obtido",
+      "wayback": "NAO OBTIDO (CDX 503)",
+      "idade_operacao": "idade da operação não obtida — products.json redireciona para a home e o Wayback respondeu 503; os dois métodos da skill falharam"
+    }
+  ],
+  "lojas_levantadas_nao_aprofundadas": [
+    {
+      "nome": "Popilush",
+      "dominio": "popilush.com",
+      "lado": "feminino",
+      "ativos_no_termo": 1156,
+      "catalogo": 250,
+      "mediana": 60.0,
+      "primeiro_produto": "2024-12",
+      "stack": "Klaviyo, Okendo, Loox, Yotpo, TikTok, Pinterest, GTM",
+      "social": "IG+TikTok+YouTube",
+      "motivo": "marca consolidada de shapewear-dress com cluster de paginas por pais (Popilush, Popilush-au); serve de referencia de teto do nicho, nao de molde replicavel"
+    },
+    {
+      "nome": "Shapellx",
+      "dominio": "shapellx.com",
+      "lado": "feminino",
+      "catalogo": 179,
+      "mediana": 58.0,
+      "primeiro_produto": "2019-08",
+      "motivo": "marca de shapewear com 7 anos e fulfillment declarado nos EUA ('Ship From U.S. & Fast Delivered'); nao e molde de dropship"
+    },
+    {
+      "nome": "Discount Outlet (nome estilizado)",
+      "page_id": "998873649985040",
+      "lado": "masculino",
+      "ativos": 194,
+      "historico": 194,
+      "motivo": "194 ativos em camisa de linho masculina, mas o dominio de destino nao foi identificado (WebFetch no snapshot falhou com socket hang up e a pagina usa nome estilizado sem dominio no titulo). Sem dominio nao da pra coletar catalogo, stack nem trafego."
+    },
+    {
+      "nome": "MentalmensShop",
+      "page_id": "625845107272632",
+      "lado": "masculino",
+      "ativos": 135,
+      "motivo": "segunda pagina do mesmo dono da Mentalmens (mesmo criativo DPA) — contada no cluster, nao como loja separada"
+    },
+    {
+      "nome": "Mirelle",
+      "page_id": "1164610183410881",
+      "lado": "feminino",
+      "ativos": 2,
+      "historico": 8,
+      "motivo": "REPROVADA no gate: 2 anuncios ativos, muito abaixo do corte de 25"
+    }
+  ],
+  "dados_nao_obtidos": [
+    {
+      "dado": "Wayback / idade de dominio de 7 das 8 lojas",
+      "tentativas": [
+        "CDX API com limit=1",
+        "CDX API com filter=statuscode:200 e pausa de 2s"
+      ],
+      "bloqueio": "HTTP 503 Service Unavailable intermitente do web.archive.org",
+      "impacto": "a idade da operacao foi sustentada na data do 1o produto do products.json (metodo principal da skill). So Angel Curves e Aelidice tiveram leitura de Wayback."
+    },
+    {
+      "dado": "Catalogo, stack, social e idade da Mentalmens",
+      "tentativas": [
+        "products.json",
+        "curl -sL na home"
+      ],
+      "bloqueio": "HTTP 403 em ambos",
+      "impacto": "a ficha da Mentalmens fica sem ticket medido, sem tech stack e sem idade — o unico lado masculino com volume relevante fica parcialmente cego."
+    },
+    {
+      "dado": "Dominio da pagina 'Discount Outlet' (194 ativos, linho masculino)",
+      "tentativas": [
+        "WebFetch no ad_snapshot_url (socket hang up)",
+        "leitura do page_name (nome estilizado, sem dominio)"
+      ],
+      "bloqueio": "snapshot da Ad Library nao renderizou via WebFetch",
+      "impacto": "perde-se a 3a loja masculina com volume; o lado masculino fica com 2 fichas completas em vez de 3."
+    },
+    {
+      "dado": "Longevidade real do criativo campeao de 7 das 8 lojas",
+      "tentativas": [
+        "amostra ACTIVE limit=50 e limit=25 por page_id"
+      ],
+      "bloqueio": "a API retorna os anuncios por RECENCIA, nao por antiguidade; nao existe parametro de ordenacao",
+      "impacto": "so Angel Curves teve longevidade confirmada (51 dias). Para as outras, o ranking de criativo esta sustentado em duplicacao e dominancia na amostra, nao em tempo no ar."
+    },
+    {
+      "dado": "Volume absoluto de busca (Google Ads Keyword Planner)",
+      "tentativas": [
+        "nao executado nesta pesquisa"
+      ],
+      "bloqueio": "-",
+      "impacto": "temos a curva relativa do Trends e a direcao, mas nao o numero absoluto de buscas/mes por pais."
+    }
+  ],
+  "mercados_por_pais": {
+    "metodo": "Ad Library publica (contagem por palavra-chave, anuncios ATIVOS). Termo AMPLO = tamanho do mercado da categoria. Termo de ANGULO = concorrencia no angulo especifico. Razao = angulo / amplo: razao baixa com mercado amplo grande e a melhor assimetria.",
+    "aviso_de_comparabilidade": "'mens shirt' (2 palavras comuns) casa com muito mais anuncio que 'shapewear' (1 palavra tecnica de categoria). Os dois numeros NAO sao comparaveis entre si como se fossem o tamanho de cada mercado. A comparacao valida e a RAZAO dentro da mesma categoria, entre paises.",
+    "dados": {
+      "US": {
+        "shapewear": 11000,
+        "tummy control bodysuit": 570,
+        "mens shirt": 12000,
+        "razao_pct": 5.2
+      },
+      "GB": {
+        "shapewear": 4500,
+        "tummy control bodysuit": 150,
+        "mens shirt": 5800,
+        "razao_pct": 3.3
+      },
+      "CA": {
+        "shapewear": 5800,
+        "tummy control bodysuit": 210,
+        "mens shirt": 6000,
+        "razao_pct": 3.6
+      },
+      "AU": {
+        "shapewear": 4800,
+        "tummy control bodysuit": 170,
+        "mens shirt": 5700,
+        "razao_pct": 3.5
+      },
+      "DE": {
+        "shapewear damen": 16,
+        "bauchweg body damen": 0,
+        "herren hemd": 180
+      },
+      "ES": {
+        "faja reductora mujer": 4,
+        "body reductor abdomen": 320,
+        "camisa hombre": 3400
+      },
+      "MX": {
+        "faja colombiana mujer": 7,
+        "faja reductora abdomen": 8,
+        "camisa hombre": 4700
+      },
+      "FR": {
+        "gaine amincissante femme": "nao parseou",
+        "body gainant ventre": 84,
+        "chemise homme": 1600
+      },
+      "IT": {
+        "guaina modellante donna": 14,
+        "body contenitivo pancia": 5,
+        "camicia uomo": 750
+      }
+    },
+    "leitura": "US e o maior mercado de shapewear (11.000) mas com o angulo mais ocupado (razao 5,2%). GB, CA e AU tem mercado de 40-53% do US com o angulo 30-40% MENOS ocupado (razao 3,3-3,6%). Europa continental e America Latina estao praticamente vazias em shapewear no Meta (DE 16, ES 4, IT 14, MX 7) — mercado que nao existe, nao brecha.",
+    "recomendacao": "US como mercado principal (volume e infraestrutura de fornecedor/frete ja maduros para dropship), com CA como segundo passo natural: mesmo idioma, mesma moeda de operacao pratica, razao de assimetria melhor (3,6%) e nenhum custo adicional de traducao ou criativo novo."
+  },
+  "comparacao_feminino_masculino": {
+    "aviso": "A primeira leitura desta pesquisa (volume de anuncio bruto) sugeria que o lado feminino era muito maior. A medicao por pais CORRIGIU isso: 'mens shirt' tem MAIS anuncios ativos que 'shapewear' em todos os 4 paises anglofonos medidos (US 12.000 vs 11.000; GB 5.800 vs 4.500; CA 6.000 vs 5.800; AU 5.700 vs 4.800). O argumento a favor do feminino NAO e volume de midia.",
+    "o_que_decide": [
+      {
+        "criterio": "Molde replicavel por iniciante",
+        "feminino": "BBEUU: 4 meses de operacao, stack de 2 ferramentas (GemPages+gtag), ticket $19,99, 42 ativos. Scorecard 11/12 = NIVEL INICIANTE.",
+        "masculino": "Nenhuma loja masculina qualificada pontuou acima de 8/12. A melhor (Fioboc) e NIVEL AVANCADO (5/12).",
+        "vence": "feminino"
+      },
+      {
+        "criterio": "Custo de achar o vencedor (historico de anuncios queimados)",
+        "feminino": "Celsior 1.406 no historico para 769 ativos (54,7% sobrevivem). LilyLove 294 para 222 (75,5%). BBEUU 42 para 42 (100%).",
+        "masculino": "Fioboc 67.467 no historico para 267 ativos: 0,4% sobrevivem. Mentalmens 932 para 135 (14,5%).",
+        "vence": "feminino, por ordens de magnitude"
+      },
+      {
+        "criterio": "Mecanismo de compra (julgamento.md)",
+        "feminino": "Shapewear = inseguranca corporal + ocasiao (casamento, evento, verao). Dor estetica com urgencia: compra pouco adiavel.",
+        "masculino": "Camisa de linho, polo, cargo, jogger = autoexpressao/conforto. A skill documenta autoexpressao como o mecanismo que escala MAL, por ser compra adiavel.",
+        "vence": "feminino"
+      },
+      {
+        "criterio": "Comportamento de compra online",
+        "feminino": "71% das mulheres compram moda online; 7 compras/ano; gasto anual US$1.512.",
+        "masculino": "49% dos homens compram moda online; 5 compras/ano; gasto anual US$1.232 — porem ticket por transacao maior (US$220 vs US$151).",
+        "vence": "feminino em frequencia e penetracao; masculino em ticket por transacao"
+      },
+      {
+        "criterio": "Objecao explicita e atacavel",
+        "feminino": "Reclamacao n1 documentada e o 'roll-down' (enrola ao sentar), seguida de 'digs in' e 'e um treino pra vestir'. Os vencedores ja respondem com mecanismo fisico nomeado (tiras de silicone, barbatana de aco, fecho frontal).",
+        "masculino": "A fricção e mais difusa (passar roupa, nao saber combinar). A Fioboc responde com tecido tecnico e a Mentalmens com conjunto pronto, mas nao ha uma objecao unica dominante.",
+        "vence": "feminino"
+      }
+    ],
+    "contra_argumento_honesto": "O lado masculino nao e deserto por falta de tentativa: Fioboc (267 ativos, 500 anuncios tambem no Google), Mentalmens (135) e uma terceira pagina com 194 ativos provam que ha dinheiro rodando. E o ticket por transacao masculino e 46% maior. O que desqualifica o masculino para ESTE mentorado nao e ausencia de mercado, e o custo de entrada: a operacao masculina que funciona queimou 67 mil criativos para sustentar 267 no ar.",
+    "veredito": "FEMININO, sub-nicho SHAPEWEAR. Nao por ter mais midia (nao tem), mas por ser o unico lado onde a pesquisa encontrou molde de NIVEL INICIANTE com prova de venda, mecanismo de urgencia e objecao clara para atacar."
+  },
+  "correcoes_da_revisao_de_qualidade": [
+    {
+      "achado": "Faturamento da OGLmove estava em ~$2,4M/mes, derivado de 1,4 milhao de visitas do SimilarWeb.",
+      "problema": "A mesma pagina do SimilarWeb mostra \"No Data Available\" nos tres rankings. Um site com esse volume seria rankeado. O valor veio do widget de comparacao lateral, nao da medicao do dominio.",
+      "correcao": "Trafego declarado como nao obtido; faturamento recalculado por proxy de midia ($16K a $81K, selo estimado incerto). Veredito OBSERVAR mantido, agora sustentado no volume de midia (31.475 no historico) e nao no trafego.",
+      "fase": "Fase 8 (julgamento de qualidade), pergunta 3: \"algum resultado e implausivel na ordem de grandeza?\""
+    }
+  ]
+}
